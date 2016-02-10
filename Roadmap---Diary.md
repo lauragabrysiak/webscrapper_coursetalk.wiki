@@ -22,10 +22,25 @@ Intended is to document the thought process and the roadmap of the project witho
 
 * 26.01.2016
    * First version of the Scraper was created! First the IDE had to be chosen and PyCharm was the clear winner among all other IDEs for Python.
+   * Bottom up approach: 
+        * Stage 1: Starting scraping the informations on the first page: review, user_info (one course, one page)
+        * Stage 2: Proceed with multi-pages in order to scrape all reviews and all informations (one course, all pages)
+        * Stage 3: Fetch all courses pages and hope to apply same script for one course with regex (all courses, all pages)
+   * Stage 1 (one course, one page)
 
 * 27.01.2016
 
 
 * 29.01.2016 - 09.02.2016 [BREAK]
 
-*
+## February 2016
+* 10.02.106
+   * Thinking about the difference between Beautiful Soup and Srapy:
+        * Scrapy: http://scrapy.org/
+        * BeautifulSoup: http://www.crummy.com/software/BeautifulSoup/bs3/documentation.html#Using%20tag%20names%20as%20members
+
+   * I have been working until now with BeautifulSoup which is actually NO fetching library but rather a HTML parser which involves at the same time some (dis-)advantages. When remaining within the domain of an HTML document BeautifulSoup comes in very handy to extract and transform information. However in this case when fetching data on higher scale, Scrapy might be a better choice since it has many functionalities already built in that ease the process of fetching large amount of data.
+
+   * I am a bit frustrated, since I have built the entire Stage 1 / 2 scraper with Beautiful Soup and current I am struggling with fetching the course list due to the inner structure of the Coursetalk site. I can only either fetch them based on the providers or the subject which will either ways lead to further iterations (and deep hierarchies) to fetch the data.
+
+
