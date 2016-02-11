@@ -41,6 +41,8 @@ Intended is to document the thought process and the road-map of the project with
 * 10.02.106
    * Thinking about the difference between Beautiful Soup and Srapy:
         * Scrapy: http://scrapy.org/
+        * Nice Scrapy Tutorial: http://doc.scrapy.org/en/latest/intro/tutorial.html
+
         * BeautifulSoup: http://www.crummy.com/software/BeautifulSoup/bs3/documentation.html#Using%20tag%20names%20as%20members
 
    * I have been working until now with BeautifulSoup which is actually NO fetching library but rather a HTML parser which involves at the same time some (dis-)advantages. When remaining within the domain of an HTML document BeautifulSoup comes in very handy to extract and transform information. However in this case when fetching data on higher scale, Scrapy might be a better choice since it has many functionalities already built in that ease the process of fetching large amount of data.
