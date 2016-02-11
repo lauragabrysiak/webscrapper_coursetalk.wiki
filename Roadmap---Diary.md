@@ -1,12 +1,14 @@
-This is the Roadmap of the project:
+This is the Road-map of the project:
 
-Intended is to document the thought process and the roadmap of the project without being any technical documentation.
+Intended is to document the thought process and the road-map of the project without being any technical documentation.
 
 # Diary Log:
 ## December 2015
+
 * 15.11.2015 - 15.12.2015
    * The first research proposal is finished! 
         * 1st Research proposal: https://docs.google.com/document/d/1qLDj-Zje-iMmThMh1-NZAizofXU32OGfd9xej7uXDj4
+            
    * A Scraper was started with R and RCurl (waste of time!) and rvest
         * rvest: https://cran.r-project.org/web/packages/rvest/index.html
         * RCurl: https://cran.r-project.org/web/packages/RCurl/index.html
@@ -30,6 +32,8 @@ Intended is to document the thought process and the roadmap of the project witho
 
 * 27.01.2016
 
+   * Last BeautifulSoup version: 4
+       * New features: Fetching of head and body of HTML. Currently all reviews ca be extracted. The format of date has yet to be changed and also the review id has to be yet extracted. Both are tag attributes. Also utf8 coding should be stated globally and not locally.
 
 * 29.01.2016 - 09.02.2016 [BREAK]
 
@@ -42,5 +46,9 @@ Intended is to document the thought process and the roadmap of the project witho
    * I have been working until now with BeautifulSoup which is actually NO fetching library but rather a HTML parser which involves at the same time some (dis-)advantages. When remaining within the domain of an HTML document BeautifulSoup comes in very handy to extract and transform information. However in this case when fetching data on higher scale, Scrapy might be a better choice since it has many functionalities already built in that ease the process of fetching large amount of data.
 
    * I am a bit frustrated, since I have built the entire Stage 1 / 2 scraper with Beautiful Soup and current I am struggling with fetching the course list due to the inner structure of the Coursetalk site. I can only either fetch them based on the providers or the subject which will either ways lead to further iterations (and deep hierarchies) to fetch the data.
+
+* 11.02.106
+
+   * Today I successfully launched the Coursetalk Spider in Scrapy. I am currently writing for the csv outcome to finish. If I succeed, I will soon have over 40 K courses however with no reviews. The next step to consider is if an integration between BeautifSoup and Scrapy makes sense or If the one source code should be converted into the other one. Time to write back to Shea and Prof Lessman with the good news! The Scrapy code was inspired by snowneji. See https://github.com/snowneji/Coursetalk_Spider.
 
 
