@@ -49,8 +49,19 @@ Intended is to document the thought process and the road-map of the project with
 
    * I am a bit frustrated, since I have built the entire Stage 1 / 2 scraper with Beautiful Soup and current I am struggling with fetching the course list due to the inner structure of the Coursetalk site. I can only either fetch them based on the providers or the subject which will either ways lead to further iterations (and deep hierarchies) to fetch the data.
 
-* 11.02.106
+* 11.02.2016
 
    * Today I successfully launched the Coursetalk Spider in Scrapy. I am currently writing for the csv outcome to finish. If I succeed, I will soon have over 40 K courses however with no reviews. The next step to consider is if an integration between BeautifSoup and Scrapy makes sense or If the one source code should be converted into the other one. Time to write back to Shea and Prof Lessman with the good news! The Scrapy code was inspired by snowneji. See https://github.com/snowneji/Coursetalk_Spider.
+
+* 14.02.2016
+
+   * Happy Valentine's! I am still struggling with the "in-between storage" of the course reviews. My list index ist out of range. I was thinking to re-make the second part with Scrapy.  
+
+   * Currently all high-level for every course can be extracted including the URLs. With Beautifulsoup I can access each individual course and extract each review and user-data. Since I have more than 3-4 for loops the data storage got really messy... :(
+
+   * Until now I have 67304 reviews for a total of 45543 courses. 38418 courses (~ 57%) have no reviews. Currently calculating the significance of the data proportion. 
+
+
+
 
 
