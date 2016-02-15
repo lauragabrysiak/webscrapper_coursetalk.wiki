@@ -59,9 +59,11 @@ Intended is to document the thought process and the road-map of the project with
 
    * Currently all high-level for every course can be extracted including the URLs. With Beautifulsoup I can access each individual course and extract each review and user-data. Since I have more than 3-4 for loops the data storage got really messy... :(
 
-   * Until now I have 67304 reviews for a total of 45543 courses. 38418 courses (~ 57%) have no reviews. Currently calculating the significance of the data proportion. 
+   * Until now I have 67304 reviews for a total of 45543 courses. 38418 courses (~ 57%) have no reviews. Currently calculating the significance of the data proportion. 28886 courses with 67304 reviews can be processed.
 
+*data: review_sum, null probability 0.5, X-squared = 1349.7, df = 1, p-value < 2.2e-16, alternative hypothesis: true p is not equal to 0.5, 95 percent confidence interval: 0.4254443 0.4329377, sample estimates: p: 0.429187* 
 
+   * Slicing and Subsetting data with Python (Pandas lib): http://www.datacarpentry.org/python-ecology/02-index-slice-subset. Panda turned out to be a real breakthrough! It is quite similar to the R notation. 
 
 
 
