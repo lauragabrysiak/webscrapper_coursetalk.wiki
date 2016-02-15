@@ -63,7 +63,7 @@ Intended is to document the thought process and the road-map of the project with
 
    * *data: review_sum, null probability 0.5, X-squared = 1349.7, df = 1, p-value < 2.2e-16, alternative hypothesis: true p is not equal to 0.5, 95 percent confidence interval: 0.4254443 0.4329377, sample estimates: p: 0.429187* 
 
-   * Slicing and Subsetting data with Python (Pandas lib): http://www.datacarpentry.org/python-ecology/02-index-slice-subset. Panda turned out to be a real breakthrough! It is quite similar to the R notation. 
+   * Slicing and Subsetting data with Python (Pandas lib): http://www.datacarpentry.org/python-ecology/02-index-slice-subset. Panda turned out to be a real breakthrough! It is quite similar to the R notation. (lookup also http://chrisalbon.com/python/pandas_dataframe_importing_csv.html)
 
 * 15.02.2016
 
@@ -80,7 +80,7 @@ Intended is to document the thought process and the road-map of the project with
 
    * *"Date", "rating" (user), "status" (completed, taking now, dropped), "review", REVIEW_NUM "(user)" course_completed_num "(user)" user_name "," review_id "*
 
-The IPs of the students can be possibly be extracted in the future.
+   * The IPs of the students can be possibly be extracted in the future.
 
 
 
