@@ -68,7 +68,7 @@ Intended is to document the thought process and the road-map of the project with
 * 15.02.2016
 
    *Just a quick in-between sum-up: 
-   * [COURSES] Overall, the platform has 45543 courses and even though only 57% were reviewed, there are at least 28886 courses with a total of 67304 reviews to be further analyzed. 
+   *[COURSES] Overall, the platform has 45543 courses and even though only 57% were reviewed, there are at least 28886 courses with a total of 67304 reviews to be further analyzed. 
 
 The courses have 9 'unique' variables:
 
@@ -76,7 +76,7 @@ The courses have 9 'unique' variables:
 
 Nevertheless, the variables can be still extended. For example, it is quite easy to get the number of participants in the course or to calculate if the course is either technical or not. Unfortunately the drop-out rate cannot be directly extracted, however, the price of the courses is an interesting variable that can be examined in more detail.
 
-   * [REVIEWS] The reviews have been a total of 8 also unique variables:
+   *[REVIEWS] The reviews have been a total of 8 also unique variables:
 
 *"Date", "rating" (user), "status" (completed, taking now, dropped), "review", REVIEW_NUM "(user)" course_completed_num "(user)" user_name "," review_id "*
 
