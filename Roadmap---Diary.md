@@ -156,11 +156,20 @@ stopwords = TRUE))`
 `inspect(tdm[c("price", "texas"), c("127", "144", "191", "194")])`
 
 `inspect(dtm[1:5, 273:276])`
-* 03.02.2016 II
-   * A new R code has been tested. The new R class:
-         1. reviews from [SELECTION] are loaded
-         2. reviews (csv) are converted into a Corpus
-         3. Corpus is normalized: (1-) tokenization {punctuation, number, special character removal}, (2-) language identification & stopwords removal
-         4. Corpus is Stemmed (check again)
-         5. TDM/DTM Review/Term Matrix
-         6. Term Freq Matrix is created and plotted
+
+* 03.02.2016 (II)
+
+   * In order to start creating a structure which helps to keep a future overview the code(s) (w. issues) will be referred as within the DM/TM Process stage they belong to. As a reminder, the main DM/TM Process stages are:
+             * [SELECTION]
+             * [PREPROCESSING]
+             * [TRANSFORMATION]
+             * [DM/TM/SA]
+             * [INTERPRETATION/EVALUATION]
+
+   * A new R code has been tested which process the output of the crawled courses. The new R class:
+     1. reviews from [SELECTION] are loaded
+     2. reviews (csv) are converted into a Corpus
+     3. Corpus is normalized: (1-) tokenization {punctuation, number, special character removal}, (2-) language identification & stopwords removal
+     4. Corpus is Stemmed (check again)
+     5. TDM/DTM Review/Term Matrix
+     6. Term Freq Matrix is created and plotted
