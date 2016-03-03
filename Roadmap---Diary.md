@@ -158,9 +158,9 @@ stopwords = TRUE))`
 `inspect(dtm[1:5, 273:276])`
 * 03.02.2016 II
    * A new R code has been tested. The new R class:
-         1- reviews from [SELECTION] are loaded
-         2- reviews (csv) are converted into a Corpus
-         3- Corpus is normalized: (1-) tokenization {punctuation, number, special character removal}, (2-) language identification & stopwords removal
-         4- Corpus is Stemmed (check again)
-         5- TDM/DTM Review/Term Matrix
-         6- Term Freq Matrix is created and plotted
+         1. reviews from [SELECTION] are loaded
+         2. reviews (csv) are converted into a Corpus
+         3. Corpus is normalized: (1-) tokenization {punctuation, number, special character removal}, (2-) language identification & stopwords removal
+         4. Corpus is Stemmed (check again)
+         5. TDM/DTM Review/Term Matrix
+         6. Term Freq Matrix is created and plotted
