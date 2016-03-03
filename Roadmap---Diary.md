@@ -98,15 +98,27 @@ Intended is to document the thought process and the road-map of the project with
    * See below the output of each method. Specially the term # is different.
 
 `> tdm`
+
 `<<TermDocumentMatrix (terms: 10636, documents: 1)>>`
+
 `Non-/sparse entries: 10636/0`
+
 `Sparsity           : 0%`
+
 `Maximal term length: 78`
+
 `Weighting          : term frequency (tf)`
 
+
 `> dtm`
+
 `<<DocumentTermMatrix (documents: 2780, terms: 10502)>>`
+
 `Non-/sparse entries: 78260/29117300`
+
 `Sparsity           : 100%`
+
 `Maximal term length: 78`
+
 `Weighting          : term frequency (tf)`
+
