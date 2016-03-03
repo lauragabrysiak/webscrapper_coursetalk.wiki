@@ -82,5 +82,26 @@ Intended is to document the thought process and the road-map of the project with
 
         * The IPs of the students can be possibly be extracted in the future.
 
+## March 2016
 
+* 03.02.2016
+   * Although the crawler code is yet not ready (the for loop scope between the course to review data is still faulty) I decided to move on with a first round of TM/SA for the first reviews set (Python course). It is the first time I use R for this issue. Previously I have used Pythons NLTK library which still remains a good alternative and/or complement.
+   * The process aimed will be:
+        * Data identification/collection: (crawler) [Information Retrieval]. The data is however still as a data frame form. In R at least an intermediary step is needed to convert the csv into either a set of documents (doc per row) or a whole document (line per row). We will further see the differences and why this step although minor of great importance is.
 
+        * Data normalization:  lower case conversion, tokenization, lemmatization, annotation (POS-Tagging, Sentiment Tagging) 
+        * Sentiment Analysis (lookup of the normalization part is even needed): Use of N,Adj.... what about Verbs? Text analytics (length of sentence, #Adv, #Verbs, subjectivity, objectivity)
+ 
+
+> tdm
+<<TermDocumentMatrix (terms: 10636, documents: 1)>>
+Non-/sparse entries: 10636/0
+Sparsity           : 0%
+Maximal term length: 78
+Weighting          : term frequency (tf)
+> dtm
+<<DocumentTermMatrix (documents: 2780, terms: 10502)>>
+Non-/sparse entries: 78260/29117300
+Sparsity           : 100%
+Maximal term length: 78
+Weighting          : term frequency (tf)
