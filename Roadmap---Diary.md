@@ -97,7 +97,7 @@ Intended is to document the thought process and the road-map of the project with
       2.  the other method converts csv -> one document (i.e row to line)
    * See below the output of each method. Specially the term # is different.
 
-`> tdm`
+`> tdm`\n
 `<<TermDocumentMatrix (terms: 10636, documents: 1)>>`
 `Non-/sparse entries: 10636/0`
 `Sparsity           : 0%`
