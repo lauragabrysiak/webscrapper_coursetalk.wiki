@@ -160,11 +160,11 @@ stopwords = TRUE))`
 * 03.02.2016 (II)
 
    * In order to start creating a structure which helps to keep a future overview the code(s) (w. issues) will be referred as within the DM/TM Process stage they belong to. As a reminder, the main DM/TM Process stages are:
-             * [SELECTION]
-             * [PREPROCESSING]
-             * [TRANSFORMATION]
-             * [DM/TM/SA]
-             * [INTERPRETATION/EVALUATION]
+     1. [SELECTION]
+     2. [PREPROCESSING]
+     3. [TRANSFORMATION]
+     4. [DM/TM/SA]
+     5. [INTERPRETATION/EVALUATION]
 
    * A new R code has been tested which process the output of the crawled courses. The new R class:
      1. reviews from [SELECTION] are loaded
