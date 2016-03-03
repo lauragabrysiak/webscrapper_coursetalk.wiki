@@ -3,19 +3,19 @@
 ## Introduction / General Infos
 ###Issues
 
-## SELECTION
+## 1. SELECTION
 [course_spider.py](https://github.com/gralgomez/coursetalk_sa_moocs/blob/v3/Selection/course_spider.py)
 ###Issues
 
-## PREPROCESSING
+## 2. PREPROCESSING
 [reviews_processing_nlp.R](https://github.com/gralgomez/coursetalk_sa_moocs/blob/v3/Preprocessing/reviews_processing_nlp.R)
 ###Issues
 
-## TRANSFORMATION
+## 3. TRANSFORMATION
 ###Issues
 
-## DM / TM / SA
+## 4. DM / TM / SA
 ###Issues
 
-## INTERPRETATION / EVALUATION
+## 5. INTERPRETATION / EVALUATION
 ###Issues
