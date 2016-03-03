@@ -122,36 +122,36 @@ Intended is to document the thought process and the road-map of the project with
 
 `Weighting          : term frequency (tf)`
 
-> TermDocumentMatrix {tm}	R Documentation
-> Term-Document Matrix
+` TermDocumentMatrix {tm}	R Documentation`
+ `Term-Document Matrix`
 
-> Description
+ `Description`
 
-> Constructs or coerces to a term-document matrix or a document-term matrix.
+ `Constructs or coerces to a term-document matrix or a document-term matrix.`
 
-> Usage
+ `Usage`
 
-> TermDocumentMatrix(x, control = list())
-> DocumentTermMatrix(x, control = list())
-> as.TermDocumentMatrix(x, ...)
-> as.DocumentTermMatrix(x, ...)
+ `TermDocumentMatrix(x, control = list())`
+ `DocumentTermMatrix(x, control = list())`
+ `as.TermDocumentMatrix(x, ...)`
+ `as.DocumentTermMatrix(x, ...)`
 
-> Value
+ `Value`
 
-> An object of class TermDocumentMatrix or class DocumentTermMatrix (both inheriting from a simple triplet matrix in package slam) containing a sparse term-document matrix or document-term matrix. The attribute Weighting contains the weighting applied to the matrix.
+ `An object of class TermDocumentMatrix or class DocumentTermMatrix (both inheriting from a simple triplet matrix in package slam) containing a sparse term-document matrix or document-term matrix. The attribute Weighting contains the weighting applied to the matrix.`
 
-> Examples
+ `Examples`
 
-> data("crude")
-> tdm <- TermDocumentMatrix(crude,
->                           control = list(removePunctuation = TRUE,
->                                          stopwords = TRUE))
-> dtm <- DocumentTermMatrix(crude,
->                           control = list(weighting =
->                                          function(x)
->                                          weightTfIdf(x, normalize =
->                                                      FALSE),
->                                          stopwords = TRUE))
-> inspect(tdm[202:205, 1:5])
-> inspect(tdm[c("price", "texas"), c("127", "144", "191", "194")])
-> inspect(dtm[1:5, 273:276])
+ `data("crude")`
+ `tdm <- TermDocumentMatrix(crude,`
+                           `control = list(removePunctuation = TRUE,`
+                                          `stopwords = TRUE))`
+ `dtm <- DocumentTermMatrix(crude,`
+                           `control = list(weighting =`
+                                          `function(x)`
+                                          `weightTfIdf(x, normalize =`
+                                                      `FALSE),`
+                                          `stopwords = TRUE))`
+ `inspect(tdm[202:205, 1:5])`
+ `inspect(tdm[c("price", "texas"), c("127", "144", "191", "194")])`
+ `inspect(dtm[1:5, 273:276])`
