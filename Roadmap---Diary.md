@@ -92,16 +92,22 @@ Intended is to document the thought process and the road-map of the project with
         * Data normalization:  lower case conversion, tokenization, lemmatization, annotation (POS-Tagging, Sentiment Tagging) 
         * Sentiment Analysis (lookup of the normalization part is even needed): Use of N,Adj.... what about Verbs? Text analytics (length of sentence, #Adv, #Verbs, subjectivity, objectivity)
  
-
+   * Corpus creation. Until now two methods have been tested with the "tm" library of R:
+      1.  One method converts csv -> set of documents (i.e row to doc) and 
+      2.  the other method converts csv -> one document (i.e row to line)
+   * See below the output of each method. Specially the term # is different.
+`
 > tdm
 <<TermDocumentMatrix (terms: 10636, documents: 1)>>
 Non-/sparse entries: 10636/0
 Sparsity           : 0%
 Maximal term length: 78
 Weighting          : term frequency (tf)
+
 > dtm
 <<DocumentTermMatrix (documents: 2780, terms: 10502)>>
 Non-/sparse entries: 78260/29117300
 Sparsity           : 100%
 Maximal term length: 78
 Weighting          : term frequency (tf)
+`
