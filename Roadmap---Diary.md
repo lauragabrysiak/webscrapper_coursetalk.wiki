@@ -95,7 +95,7 @@ Intended is to document the thought process and the road-map of the project with
    * Corpus creation. Until now two methods have been tested with the "tm" library of R:
       1.  One method converts csv -> set of documents (i.e row to doc) and 
       2.  the other method converts csv -> one document (i.e row to line)
-   * See below the output of each method. Specially the term # is different.
+   * See below the output of each method. Specially the term # is different. (SOLVED ----> difference due to stopwords)
 
 `> tdm`
 
