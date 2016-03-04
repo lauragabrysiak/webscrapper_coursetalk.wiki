@@ -173,3 +173,22 @@ stopwords = TRUE))`
      4. Corpus is Stemmed (check again)
      5. TDM/DTM Review/Term Matrix
      6. Term Freq Matrix is created and plotted
+
+* 04.02.2016
+   * There is an overview of the different variables for both datasets (Courses/Reviews)
+   * Today I talked with Maike about the whole setting. probably will clean all instances which are not relevant and then merge both csv's so that each review is mapped with the course info.
+   * I figured out that at Review dataset V$3 = V$9 (status or course stage). However, the values of both variables which were created with  the same regex but at different scopes are different. I will have to check this later out.
+   * I was thinking of either starting with Dropped/Completed/Taking Now or just aggregate all reviews nd compare them with these groups. I already started taking a peak on the analytics (see below):
+  
+`summary(reviews.empty$course_rating)`
+
+    `Min.  1st Qu.   Median     Mean  3rd Qu.     Max. `
+
+`0.000000 0.000000 0.000000 0.003904 0.000000 6.000000 `
+
+
+`> summary(reviews.nonempty$course_rating)`
+
+   `Min. 1st Qu.  Median    Mean 3rd Qu.    Max. `
+
+  `0.000   8.000   9.000   8.365   9.000  10.000 `
