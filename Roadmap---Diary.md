@@ -84,7 +84,7 @@ Intended is to document the thought process and the road-map of the project with
 
 ## March 2016
 
-* 03.02.2016
+* 03.03.2016
    * Although the crawler code is yet not ready (the for loop scope between the course to review data is still faulty) I decided to move on with a first round of TM/SA for the first reviews set (Python course). It is the first time I use R for this issue. Previously I have used Pythons NLTK library which still remains a good alternative and/or complement.
    * The process aimed will be:
         * Data identification/collection: (crawler) [Information Retrieval]. The data is however still as a data frame form. In R at least an intermediary step is needed to convert the csv into either a set of documents (doc per row) or a whole document (line per row). We will further see the differences and why this step although minor of great importance is.
@@ -157,7 +157,7 @@ stopwords = TRUE))`
 
 `inspect(dtm[1:5, 273:276])`
 
-* 03.02.2016 (II)
+* 03.03.2016 (II)
 
    * In order to start creating a structure which helps to keep a future overview the code(s) (w. issues) will be referred as within the DM/TM Process stage they belong to. As a reminder, the main DM/TM Process stages are:
      1. [SELECTION]
@@ -174,11 +174,11 @@ stopwords = TRUE))`
      5. TDM/DTM Review/Term Matrix
      6. Term Freq Matrix is created and plotted
 
-* 04.02.2016
+* 04.03.2016
    * There is an overview of the different variables for both datasets (Courses/Reviews)
    * Today I talked with Maike about the whole setting. probably will clean all instances which are not relevant and then merge both csv's so that each review is mapped with the course info.
    * I figured out that at Review dataset V$3 = V$9 (status or course stage). However, the values of both variables which were created with  the same regex but at different scopes are different. I will have to check this later out.
-   * I was thinking of either starting with Dropped/Completed/Taking Now or just aggregate all reviews nd compare them with these groups. I already started taking a peak on the analytics (see below):
+   * I was thinking of either starting with Dropped/Completed/Taking Now or just aggregate all reviews and compare them with these groups. I already started taking a peak on the analytics (see below):
   
 `summary(reviews.empty$course_rating)`
 
@@ -192,3 +192,21 @@ stopwords = TRUE))`
    `Min. 1st Qu.  Median    Mean 3rd Qu.    Max. `
 
   `0.000   8.000   9.000   8.365   9.000  10.000 `
+
+* 08.03.2016
+
+Today was the second meeting with prof. Lessman. Below his comments on the current state of the thesis:
+* * "1- Forschungsfragen müssen konkret skizziert werden bspw:* 1.1 Ich möchte das machen,* 1.2 Wie mache ich das
+* * 1.3 Mit welchem Daten,* 1.4 Welche Methoden (Modelle),* 1.5 Warum
+
+* * Bzgl der Modelle, genau die Variablen schauen,
+* * Daten am besten nach Nutzern gruppieren (Nutzern x Kursen)
+* * Nutzerprofil erstellen (Freq, Completed)
+* * SA vor LSI 
+* * SA hat andere Features als klassische TM bspw Punctuation, Gross/Klein
+* * Berechnen ob Nutzer mehrfach im Kurz kommentiert haben (rausfiltern)
+* * Berechnen ob Nutzer Intensiv nutzer sind
+* * Berechnen ob Nutzer nach den Dropout die Kommentare geschrieben haben (Vergleich Kurs Datum mit Review Datum)
+* * Fragen Couretalk wie die Arbeit dem helfen kann (Mngt maessig oder welche Interessen vertretten werden)
+* * Forget Demographics
+* * Forget Dropout exact Berechnung"
