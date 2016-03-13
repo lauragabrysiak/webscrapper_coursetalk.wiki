@@ -194,7 +194,8 @@ stopwords = TRUE))`
   `0.000   8.000   9.000   8.365   9.000  10.000 `
 
 * 08.03.2016
-
+   * I created a block diagram of the whole process in order to get a better overview of the concept. (done with Google Draw) Prof Lessman liked it:)
+![](https://docs.google.com/drawings/d/13wA4MNa48z0641YRkwDbIr8jOTk8S158QZeJMpYE7m0/pub?w=1499&h=939)
    * Today was the second meeting with prof. Lessman. Below his comments on the current state of the thesis:
         * "1- Forschungsfragen müssen konkret skizziert werden bspw:* 1.1 Ich möchte das machen,* 1.2 Wie mache ich das, 1.3 Mit welchem Daten,* 1.4 Welche Methoden (Modelle),* 1.5 Warum
         * Bzgl der Modelle, genau die Variablen schauen,
@@ -205,6 +206,8 @@ stopwords = TRUE))`
         * Berechnen ob Nutzer mehrfach im Kurz kommentiert haben (rausfiltern)
         * Berechnen ob Nutzer Intensiv nutzer sind
         * Berechnen ob Nutzer nach den Dropout die Kommentare geschrieben haben (Vergleich Kurs Datum mit Review Datum)
-        * Fragen Couretalk wie die Arbeit dem helfen kann (Mngt maessig oder welche Interessen vertretten werden)
+        * Fragen Coursetalk wie meiner Arbeit den helfen kann (Mngt artig bzw. welche Interessen vertretten werden)
         * Forget Demographics
         * Forget Dropout exact Berechnung"
+* 11.03.2016
+   * I figured out that the first part of the scrapper does not normalize the extracted text and thus when saving the data in csv format some of the text gets shifted to other columns. I will have to redo it today.
