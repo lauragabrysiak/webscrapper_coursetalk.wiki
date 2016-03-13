@@ -196,17 +196,15 @@ stopwords = TRUE))`
 * 08.03.2016
 
 Today was the second meeting with prof. Lessman. Below his comments on the current state of the thesis:
-* * "1- Forschungsfragen müssen konkret skizziert werden bspw:* 1.1 Ich möchte das machen,* 1.2 Wie mache ich das
-* * 1.3 Mit welchem Daten,* 1.4 Welche Methoden (Modelle),* 1.5 Warum
-
-* * Bzgl der Modelle, genau die Variablen schauen,
-* * Daten am besten nach Nutzern gruppieren (Nutzern x Kursen)
-* * Nutzerprofil erstellen (Freq, Completed)
-* * SA vor LSI 
-* * SA hat andere Features als klassische TM bspw Punctuation, Gross/Klein
-* * Berechnen ob Nutzer mehrfach im Kurz kommentiert haben (rausfiltern)
-* * Berechnen ob Nutzer Intensiv nutzer sind
-* * Berechnen ob Nutzer nach den Dropout die Kommentare geschrieben haben (Vergleich Kurs Datum mit Review Datum)
-* * Fragen Couretalk wie die Arbeit dem helfen kann (Mngt maessig oder welche Interessen vertretten werden)
-* * Forget Demographics
-* * Forget Dropout exact Berechnung"
+           * "1- Forschungsfragen müssen konkret skizziert werden bspw:* 1.1 Ich möchte das machen,* 1.2 Wie mache ich das, 1.3 Mit welchem Daten,* 1.4 Welche Methoden (Modelle),* 1.5 Warum
+           * Bzgl der Modelle, genau die Variablen schauen,
+           * Daten am besten nach Nutzern gruppieren (Nutzern x Kursen)
+           * Nutzerprofil erstellen (Freq, Completed)
+           * SA vor LSI 
+           * SA hat andere Features als klassische TM bspw Punctuation, Gross/Klein
+           * Berechnen ob Nutzer mehrfach im Kurz kommentiert haben (rausfiltern)
+           * Berechnen ob Nutzer Intensiv nutzer sind
+           * Berechnen ob Nutzer nach den Dropout die Kommentare geschrieben haben (Vergleich Kurs Datum mit Review Datum)
+           * Fragen Couretalk wie die Arbeit dem helfen kann (Mngt maessig oder welche Interessen vertretten werden)
+           * Forget Demographics
+           * Forget Dropout exact Berechnung"
