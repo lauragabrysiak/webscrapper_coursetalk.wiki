@@ -214,5 +214,7 @@ stopwords = TRUE))`
         * Forget Dropout exact Berechnung"
 
 
-* 11.03.2016
+* 13.03.2016
    * I figured out that the first part of the scrapper does not normalize the extracted text and thus when saving the data in csv format some of the text gets shifted to other columns. I will have to redo it today.
+   * I also started already working on the Market calculation of the MOOCS. For that I used (I'm using) the WDI data bases available for R. The code was already uploaded to github under:
+
