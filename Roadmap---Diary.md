@@ -216,5 +216,5 @@ stopwords = TRUE))`
 
 * 13.03.2016
    * I figured out that the first part of the scrapper does not normalize the extracted text and thus when saving the data in csv format some of the text gets shifted to other columns. I will have to redo it today.
-   * I also started already working on the Market calculation of the MOOCS. For that I used (I'm using) the WDI data bases available for R. The code was already uploaded to github under:
+   * I also started already working on the Market calculation of the MOOCS. For that I used (I'm using) the WDI data bases available for R. The code was already uploaded to github under:(moocs_market_estimation/mooc_market_calc.R)
 
