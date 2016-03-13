@@ -195,7 +195,7 @@ stopwords = TRUE))`
 
 * 08.03.2016
 
-Today was the second meeting with prof. Lessman. Below his comments on the current state of the thesis:
+   * Today was the second meeting with prof. Lessman. Below his comments on the current state of the thesis:
         * "1- Forschungsfragen müssen konkret skizziert werden bspw:* 1.1 Ich möchte das machen,* 1.2 Wie mache ich das, 1.3 Mit welchem Daten,* 1.4 Welche Methoden (Modelle),* 1.5 Warum
         * Bzgl der Modelle, genau die Variablen schauen,
         * Daten am besten nach Nutzern gruppieren (Nutzern x Kursen)
