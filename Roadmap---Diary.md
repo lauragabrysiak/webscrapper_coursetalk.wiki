@@ -217,4 +217,14 @@ stopwords = TRUE))`
 * 13.03.2016
    * I figured out that the first part of the scrapper does not normalize the extracted text and thus when saving the data in csv format some of the text gets shifted to other columns. I will have to redo it today.
    * I also started already working on the Market calculation of the MOOCS. For that I used (I'm using) the WDI data bases available for R. The code was already uploaded to github under:(moocs_market_estimation/mooc_market_calc.R)
+   * Double checked with Coursera, waiting for response now
 
+* 14.03.2016
+   * Worked today on the MOOC market estimation part. I gathered my data which I uploaded to Github \data*
+   * Also, I started today writing on the thesis. 
+   * Went to the Pruefungsbuero to get my TANS
+
+* 15.03.2016
+   * Also worked today on the MOOC market estimation part. More content than I had ever thought.
+   * I think I have my data ready, currently thinking on how to analyze the data if a logit regression would be enough. I am gaining more and more the impression that with the MOOC problem we are rather talking about the digital gap problem and emergent economies. 
+   * I will have to talk to Lessman and define how deep I analyze this topic, it could be a whole thesis on its own. [Remember to point out in thesis that analysis will be kept high-levelish?]
