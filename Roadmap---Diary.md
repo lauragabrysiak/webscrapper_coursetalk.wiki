@@ -227,4 +227,11 @@ stopwords = TRUE))`
 * 15.03.2016
    * Also worked today on the MOOC market estimation part. More content than I had ever thought.
    * I think I have my data ready, currently thinking on how to analyze the data if a logit regression would be enough. I am gaining more and more the impression that with the MOOC problem we are rather talking about the digital gap problem and emergent economies. 
-   * I will have to talk to Lessman and define how deep I analyze this topic, it could be a whole thesis on its own. [Remember to point out in thesis that analysis will be kept high-levelish?]
+   * I will have to talk to Prof. Lessman and define how deep I analyze this topic, it could be a whole thesis on its own. [Remember to point out in thesis that analysis will be kept high-levelish?]
+
+* 23.03.2016
+   * Working currently on Literature review
+
+* 24.03.2016
+   * Working currently on Literature review
+   * Found out that the double for loop can (hopefully) be solved with a 2dimensional array. Currently working on that. Good that my vast knowledge on data structures will come in handy (irony*)
