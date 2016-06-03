@@ -213,7 +213,6 @@ stopwords = TRUE))`
         * Forget Demographics
         * Forget Dropout exact Berechnung"
 
-
 * 13.03.2016
    * I figured out that the first part of the scrapper does not normalize the extracted text and thus when saving the data in csv format some of the text gets shifted to other columns. I will have to redo it today.
    * I also started already working on the Market calculation of the MOOCS. For that I used (I'm using) the WDI data bases available for R. The code was already uploaded to github under:(moocs_market_estimation/mooc_market_calc.R)
@@ -235,3 +234,10 @@ stopwords = TRUE))`
 * 24.03.2016
    * Working currently on Literature review
    * Found out that the double for loop can (hopefully) be solved with a 2dimensional array. Currently working on that. Good that my vast knowledge on data structures will come in handy (irony*)
+
+## April 2016
+
+## May 2016
+* 27.05.2016
+   * Posted following Problem to the Stackoverflow community: http://stackoverflow.com/questions/37486994/converting-character-factor-to-numeric-without-na-coercion-in-r
+   * 
